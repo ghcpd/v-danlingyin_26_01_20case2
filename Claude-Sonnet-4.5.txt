@@ -1,0 +1,78 @@
+Claude-Sonnet-4.5  :
+User: Prompt
+You are a frontend developer.
+
+Your task is to create a complete frontend application from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case tests:
+- App creation from zero
+- Dynamic list rendering
+- User interaction handling
+
+Requirements:
+- Choose any frontend stack
+- Project must be runnable
+- Generate all required files
+- Use mock data only
+
+Rules:
+- Do NOT output wireframes
+- Do NOT skip README
+- Do NOT invent features not listed
+
+--------------------------------------------------------------------------------
+
+
+GitHub Copilot: I'll create a complete FAQ Knowledge Base application using React with Vite. Let me generate all the necessary files. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/vite.config.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/src/main.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/src/App.jsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/src/App.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/README.md)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Sonnet-4.5/.gitignore)
+
+Perfect! I've created a complete FAQ Knowledge Base application. Here's what was generated:
+
+## Created Files:
+
+1. **package.json** - Project dependencies and scripts
+2. **vite.config.js** - Vite build configuration
+3. **index.html** - Entry HTML file
+4. **main.jsx** - Application entry point
+5. **App.jsx** - Main component with FAQ logic and mock data
+6. **App.css** - Complete styling with animations
+7. **README.md** - Full documentation
+8. **.gitignore** - Git ignore file
+
+## To Run the Application:
+
+```bash
+npm install
+npm run dev
+```
+
+## Features Implemented:
+
+✅ FAQ list with questions and answers  
+✅ Click to toggle answer visibility  
+✅ Accordion behavior (only one answer open at a time)  
+✅ Click open question to collapse it  
+✅ Mock data stored in code  
+✅ Single-page application  
+✅ Responsive design  
+✅ Smooth animations
+
+The app uses React with Vite, includes 5 sample FAQ items, and provides a clean, modern UI with gradient header and smooth transitions.
+
+Made changes.
