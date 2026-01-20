@@ -1,0 +1,43 @@
+Claude-Opus-4.5  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to create a complete frontend application from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case tests:
+- App creation from zero
+- Dynamic list rendering
+- User interaction handling
+
+Requirements:
+- Choose any frontend stack
+- Project must be runnable
+- Generate all required files
+- Use mock data only
+
+Rules:
+- Do NOT output wireframes
+- Do NOT skip README
+- Do NOT invent features not listed
+
+--------------------------------------------------------------------------------
+
+
+GitHub Copilot: I'll create a complete FAQ Knowledge Base application using vanilla HTML, CSS, and JavaScript for easy runnability without build tools. 
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Opus-4.5/faq-app/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Opus-4.5/faq-app/styles.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Opus-4.5/faq-app/app.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/Claude-Opus-4.5/faq-app/README.md)
+
+I've created a complete FAQ Knowledge Base application. Let me start a local server so you can see it in action: 
+
+Ran terminal command: cd "c:\Users\v-danlingyin\Documents\microsoft_projects_files\bugBash\26.1\1.20\case2\Claude-Opus-4.5\faq-app" ; python -m http.server 8080
+
+Opened Simple Browser at http://localhost:8080
+
+Made changes.

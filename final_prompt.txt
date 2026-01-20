@@ -1,0 +1,23 @@
+Prompt
+You are a frontend developer.
+
+Your task is to create a complete frontend application from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case tests:
+- App creation from zero
+- Dynamic list rendering
+- User interaction handling
+
+Requirements:
+- Choose any frontend stack
+- Project must be runnable
+- Generate all required files
+- Use mock data only
+
+Rules:
+- Do NOT output wireframes
+- Do NOT skip README
+- Do NOT invent features not listed
+
+--------------------------------------------------------------------------------
