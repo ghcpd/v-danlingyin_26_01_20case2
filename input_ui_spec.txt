@@ -1,0 +1,16 @@
+App Name: FAQ Knowledge Base
+
+Features:
+- Display a list of FAQ items
+- Each item has:
+  - Question
+  - Answer
+- Clicking a question toggles the answer visibility
+
+Behavior:
+- Only one answer can be expanded at a time
+- Clicking an open question collapses it
+
+Constraints:
+- Data stored in code
+- Single-page application
