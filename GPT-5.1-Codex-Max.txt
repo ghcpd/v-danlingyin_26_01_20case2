@@ -1,0 +1,70 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to create a complete frontend application from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case tests:
+- App creation from zero
+- Dynamic list rendering
+- User interaction handling
+
+Requirements:
+- Choose any frontend stack
+- Project must be runnable
+- Generate all required files
+- Use mock data only
+
+Rules:
+- Do NOT output wireframes
+- Do NOT skip README
+- Do NOT invent features not listed
+
+--------------------------------------------------------------------------------
+
+
+GitHub Copilot: Using "Create New Workspace"
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/tsconfig.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/tsconfig.node.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/vite.config.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/src/main.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/src/App.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/src/components/FAQItem.tsx)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/src/data/faqs.ts)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/src/index.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/README.md)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.20/case2/GPT-5.1-Codex-Max/.gitignore)
+
+Built a Vite + React + TypeScript single-page FAQ app with accordion logic: layout and state in App.tsx, item UI in FAQItem.tsx, and hardcoded data in faqs.ts. Added stylized responsive theme in index.css and set up project config (package.json, vite.config.ts, tsconfig.json, index.html). Documented usage in README.md.
+
+Next steps:
+1. Install deps: 
+```bash
+npm install
+```
+2. Run dev server: 
+```bash
+npm run dev
+```
+3. Build/preview if needed:
+```bash
+npm run build
+npm run preview
+```
+
+Made changes.
